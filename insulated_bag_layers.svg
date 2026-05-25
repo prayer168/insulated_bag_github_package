@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 520">
+  <rect width="860" height="520" rx="24" fill="#fbfdff"/>
+  <text x="430" y="55" text-anchor="middle" font-size="30" font-family="sans-serif" fill="#243b53" font-weight="700">保溫袋的分層構造</text>
+
+  <g transform="translate(110,105)">
+    <rect x="0" y="0" width="640" height="250" rx="28" fill="#f4d06f" stroke="#8d6e63" stroke-width="4"/>
+    <rect x="40" y="35" width="560" height="180" rx="22" fill="#ffd977" stroke="#c08b2c" stroke-width="3"/>
+    <rect x="95" y="63" width="450" height="124" rx="18" fill="#dff4ff" stroke="#99c1de" stroke-width="3"/>
+    <g fill="#ffffff" opacity="0.9" stroke="#8ecae6" stroke-width="2">
+      <circle cx="135" cy="124" r="18"/>
+      <circle cx="175" cy="124" r="18"/>
+      <circle cx="215" cy="124" r="18"/>
+      <circle cx="255" cy="124" r="18"/>
+      <circle cx="295" cy="124" r="18"/>
+      <circle cx="335" cy="124" r="18"/>
+      <circle cx="375" cy="124" r="18"/>
+      <circle cx="415" cy="124" r="18"/>
+      <circle cx="455" cy="124" r="18"/>
+      <circle cx="495" cy="124" r="18"/>
+    </g>
+    <rect x="145" y="90" width="350" height="68" rx="10" fill="#d3dbe4" stroke="#7f8c99" stroke-width="3"/>
+  </g>
+
+  <g font-family="sans-serif" fill="#334e68">
+    <line x1="770" y1="150" x2="675" y2="150" stroke="#9c6644" stroke-width="4"/>
+    <text x="780" y="145" font-size="22" font-weight="700">外層布料</text>
+    <text x="780" y="175" font-size="18">保護、提袋外觀</text>
+
+    <line x1="770" y1="230" x2="640" y2="230" stroke="#2a9d8f" stroke-width="4"/>
+    <text x="780" y="225" font-size="22" font-weight="700">泡棉／空氣層</text>
+    <text x="780" y="255" font-size="18">減少熱傳導</text>
+
+    <line x1="770" y1="310" x2="605" y2="310" stroke="#6c757d" stroke-width="4"/>
+    <text x="780" y="305" font-size="22" font-weight="700">內層鋁箔</text>
+    <text x="780" y="335" font-size="18">反射熱輻射</text>
+  </g>
+
+  <text x="430" y="450" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#2d6a4f" font-weight="700">保溫袋效果好，是因為「好幾層材料一起合作」。</text>
+</svg>

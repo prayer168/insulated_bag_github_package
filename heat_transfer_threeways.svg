@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560">
+  <rect width="900" height="560" rx="24" fill="#f8fbff"/>
+  <text x="450" y="52" text-anchor="middle" font-size="30" font-family="sans-serif" fill="#243b53" font-weight="700">熱移動的三種方式</text>
+
+  <g transform="translate(45,110)">
+    <rect width="250" height="360" rx="20" fill="#fff7e6" stroke="#ffd166" stroke-width="3"/>
+    <text x="125" y="45" text-anchor="middle" font-size="26" font-family="sans-serif" fill="#9c6644" font-weight="700">1. 熱傳導</text>
+    <rect x="50" y="105" width="150" height="18" rx="9" fill="#8d99ae"/>
+    <circle cx="60" cy="114" r="24" fill="#ef476f"/>
+    <circle cx="192" cy="114" r="24" fill="#adb5bd"/>
+    <text x="125" y="180" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#5c677d">熱從熱的一端</text>
+    <text x="125" y="206" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#5c677d">傳到冷的一端</text>
+    <path d="M85 114 H165" stroke="#ff7b00" stroke-width="7" marker-end="url(#a)"/>
+  </g>
+
+  <g transform="translate(325,110)">
+    <rect width="250" height="360" rx="20" fill="#ebfff3" stroke="#95d5b2" stroke-width="3"/>
+    <text x="125" y="45" text-anchor="middle" font-size="26" font-family="sans-serif" fill="#2d6a4f" font-weight="700">2. 熱對流</text>
+    <rect x="70" y="95" width="110" height="180" rx="14" fill="#d7eefc" stroke="#90caf9" stroke-width="3"/>
+    <path d="M100 245 C70 210, 70 160, 100 125" fill="none" stroke="#118ab2" stroke-width="6" marker-end="url(#b)"/>
+    <path d="M150 125 C180 160, 180 210, 150 245" fill="none" stroke="#ef476f" stroke-width="6" marker-end="url(#c)"/>
+    <text x="125" y="315" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#52796f">熱空氣或熱水會流動</text>
+    <text x="125" y="341" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#52796f">把熱一起帶走</text>
+  </g>
+
+  <g transform="translate(605,110)">
+    <rect width="250" height="360" rx="20" fill="#f6f0ff" stroke="#bdb2ff" stroke-width="3"/>
+    <text x="125" y="45" text-anchor="middle" font-size="26" font-family="sans-serif" fill="#5a189a" font-weight="700">3. 熱輻射</text>
+    <circle cx="72" cy="170" r="42" fill="#ffd166" stroke="#ffb703" stroke-width="4"/>
+    <g stroke="#ffb703" stroke-width="5">
+      <line x1="72" y1="110" x2="72" y2="78"/>
+      <line x1="72" y1="262" x2="72" y2="230"/>
+      <line x1="12" y1="170" x2="44" y2="170"/>
+      <line x1="100" y1="170" x2="132" y2="170"/>
+      <line x1="28" y1="126" x2="49" y2="147"/>
+      <line x1="95" y1="193" x2="116" y2="214"/>
+      <line x1="28" y1="214" x2="49" y2="193"/>
+      <line x1="95" y1="147" x2="116" y2="126"/>
+    </g>
+    <rect x="160" y="135" width="52" height="90" rx="8" fill="#ced4da" stroke="#6c757d" stroke-width="3"/>
+    <path d="M120 170 H155" stroke="#ff7b00" stroke-width="7" marker-end="url(#a)"/>
+    <text x="125" y="315" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#6d597a">不用接觸，也能傳熱</text>
+    <text x="125" y="341" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#6d597a">像太陽把熱送到地球</text>
+  </g>
+
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#ff7b00"/></marker>
+    <marker id="b" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#118ab2"/></marker>
+    <marker id="c" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#ef476f"/></marker>
+  </defs>
+</svg>

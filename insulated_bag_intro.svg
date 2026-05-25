@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop offset="0%" stop-color="#e8f6ff"/>
+      <stop offset="100%" stop-color="#fff8d7"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#ff7b00"/>
+    </marker>
+    <marker id="arrow2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#118ab2"/>
+    </marker>
+  </defs>
+  <rect width="800" height="520" rx="24" fill="url(#bg)"/>
+  <text x="400" y="55" text-anchor="middle" font-size="28" font-family="'Noto Sans TC','Microsoft JhengHei',sans-serif" fill="#1f2d3d" font-weight="700">保溫袋裡的鋁箔在做什麼？</text>
+
+  <rect x="240" y="130" width="320" height="250" rx="28" fill="#ffe3a3" stroke="#8d6e63" stroke-width="4"/>
+  <rect x="270" y="165" width="260" height="180" rx="18" fill="#f4f8fb" stroke="#b6c2cf" stroke-width="3"/>
+  <rect x="285" y="180" width="230" height="150" rx="14" fill="#d8dfe6" stroke="#9aa5b1" stroke-width="2"/>
+  <text x="400" y="220" text-anchor="middle" font-size="24" font-family="sans-serif" fill="#334e68" font-weight="700">銀色鋁箔層</text>
+  <text x="400" y="260" text-anchor="middle" font-size="20" font-family="sans-serif" fill="#334e68">像「熱的鏡子」</text>
+  <text x="400" y="295" text-anchor="middle" font-size="20" font-family="sans-serif" fill="#334e68">會反射一部分熱</text>
+
+  <line x1="120" y1="220" x2="240" y2="220" stroke="#ff7b00" stroke-width="8" marker-end="url(#arrow)"/>
+  <line x1="120" y1="290" x2="240" y2="290" stroke="#ff7b00" stroke-width="8" marker-end="url(#arrow)"/>
+  <text x="80" y="190" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#c2410c" font-weight="700">外面的熱</text>
+  <text x="80" y="220" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#c2410c">想跑進來</text>
+
+  <line x1="560" y1="220" x2="680" y2="220" stroke="#118ab2" stroke-width="8" marker-end="url(#arrow2)"/>
+  <line x1="560" y1="290" x2="680" y2="290" stroke="#118ab2" stroke-width="8" marker-end="url(#arrow2)"/>
+  <text x="720" y="190" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#0f4c5c" font-weight="700">袋內的熱</text>
+  <text x="720" y="220" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#0f4c5c">不容易跑掉</text>
+
+  <text x="400" y="440" text-anchor="middle" font-size="22" font-family="sans-serif" fill="#2d6a4f" font-weight="700">重點：鋁箔幫忙反射熱輻射，讓保溫袋更能保溫、也能保冷。</text>
+</svg>
